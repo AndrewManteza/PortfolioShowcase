@@ -424,6 +424,10 @@ body::before {
 	margin-bottom: 2.5rem;
 }
 
+.about-body + .about-body {
+	margin-top: -1.5rem;
+}
+
 .about-stats {
 	display: flex;
 	gap: 3rem;
@@ -695,6 +699,80 @@ body::before {
 	font-size: 0.65rem;
 	color: rgba(255, 255, 255, 0.55);
 	margin-top: 0.25rem;
+}
+
+/* Project screenshots: keep the top of the app in view */
+.canvas-image img.canvas-shot {
+	object-position: top center;
+	filter: none;
+	box-shadow: 0 10px 40px rgba(26, 26, 26, 0.18);
+}
+
+/* Text card for projects without a screenshot */
+.canvas-card {
+	width: 100%;
+	height: 100%;
+	background: var(--ink);
+	color: var(--paper);
+	padding: clamp(1.75rem, 4vw, 3.5rem);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 1.25rem;
+	overflow: auto;
+}
+
+.canvas-card-eyebrow {
+	font-family: 'DM Mono', monospace;
+	font-size: 0.65rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--accent);
+}
+
+.canvas-card-title {
+	font-family: 'Playfair Display', serif;
+	font-weight: 800;
+	font-size: clamp(1.5rem, 2.6vw, 2.4rem);
+	line-height: 1.15;
+	max-width: 18ch;
+}
+
+.canvas-card-flow {
+	list-style: none;
+	counter-reset: step;
+	display: flex;
+	flex-direction: column;
+	gap: 0.7rem;
+	max-width: 440px;
+}
+
+.canvas-card-flow li {
+	counter-increment: step;
+	font-family: 'Instrument Sans', sans-serif;
+	font-size: 0.9rem;
+	line-height: 1.45;
+	color: rgba(242, 240, 237, 0.82);
+	display: grid;
+	grid-template-columns: 2.2rem 1fr;
+}
+
+.canvas-card-flow li::before {
+	content: counter(step, decimal-leading-zero);
+	font-family: 'DM Mono', monospace;
+	font-size: 0.7rem;
+	color: rgba(242, 240, 237, 0.4);
+	padding-top: 0.2rem;
+}
+
+.canvas-card-stack {
+	font-family: 'DM Mono', monospace;
+	font-size: 0.68rem;
+	line-height: 1.6;
+	color: rgba(242, 240, 237, 0.5);
+	border-top: 1px solid rgba(242, 240, 237, 0.15);
+	padding-top: 1rem;
+	max-width: 440px;
 }
 
 /* Context images (about / contact) */

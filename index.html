@@ -23,7 +23,7 @@ https://templatemo.com/tm-616-split-index
   <div class="site-brand">
     <a class="site-title" data-nav="work">Andrew Manteza</a>
     <div class="site-divider-v"></div>
-    <span class="site-tagline">Data Analytics | AI/Machine Learning Practitioner</span>
+    <span class="site-tagline">AI &amp; Software Developer · RAG / LLM Applications</span>
   </div>
   <nav class="site-header-nav">
     <a data-nav="work" class="nav-active">Projects</a>
@@ -44,23 +44,23 @@ https://templatemo.com/tm-616-split-index
         <span>Selected Works — 2024 / 2026</span>
       </div>
       <ul class="project-list" id="projectList">
-        <li class="project-item" data-index="0" data-title="RAG Based Beer Recommendation Chatbot" data-desc="A retrieval-augmented chatbot that recommends beers from a natural-language description of your taste. Beer data is embedded and indexed in Databricks, relevant matches are retrieved, and an LLM turns them into a grounded recommendation." data-stack="Python · Databricks · LLM · RAG · Vector Search" data-live="https://ragbeerscouser.vercel.app/" data-github="https://github.com/AndrewManteza/ragbeerscouser">
+        <li class="project-item" data-index="0" data-title="RAG Based Beer Knowledge Chatbot" data-desc="A retrieval-augmented chatbot that answers questions about beer styles, flavours and brewing, grounded in the Brewers Association style guidelines. The guidelines are embedded and indexed with Databricks Vector Search, conversation history is stored in a Delta table, and a custom comparison tool contrasts two styles side by side. A React front end and an Express proxy on Vercel keep the Databricks token off the client." data-stack="Python · LangChain · Databricks Vector Search · MLflow · React · Express · Vercel" data-live="https://ragbeerscouser.vercel.app/" data-github="https://github.com/AndrewManteza/ragbeerscouser">
           <a href="#" class="project-link">
             <span class="project-number">01</span>
-            <span class="project-title">RAG Based Beer Recommendation Chatbot</span>
+            <span class="project-title">RAG Based Beer Knowledge Chatbot</span>
             <span class="project-arrow"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
             <span class="project-category">Artificial Intelligence and Machine Learning (Databricks)</span>
           </a>
         </li>
-        <li class="project-item" data-index="1" data-title="RAG Based Movie Recommendation Chatbot" data-desc="A conversational movie recommender built on retrieval-augmented generation. It retrieves relevant titles from an embedded movie dataset and uses an LLM to explain why each one fits what you asked for." data-stack="Python · Databricks · LLM · RAG" data-live="" data-github="https://github.com/YOUR-USERNAME/movie-rag-chatbot">
+        <li class="project-item" data-index="1" data-title="RAG Based Movie Recommendation Chatbot" data-desc="My capstone: a conversational movie recommender built as a LangGraph pipeline that retrieves, generates, grades its own answer and falls back to a web search when the answer is weak. Movie data from Kaggle is chunked and indexed with Databricks Vector Search, the pipeline is served as an MLflow model on a Databricks endpoint, and retrieval quality is measured with hit rate and precision@k. A Next.js chat front end runs on Vercel." data-stack="Python · LangGraph · LangChain · Databricks Vector Search · MLflow · Next.js · Vercel" data-live="https://capstonemovierecommendation.vercel.app" data-github="https://github.com/AndrewManteza/CAPSTONE_MOVIE_RECOMMENDATION">
           <a href="#" class="project-link">
             <span class="project-number">02</span>
             <span class="project-title">RAG Based Movie Recommendation Chatbot</span>
             <span class="project-arrow"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-            <span class="project-category">Artificial Intelligence (Databricks)</span>
+            <span class="project-category">Artificial Intelligence (LangGraph · Databricks)</span>
           </a>
         </li>
-        <li class="project-item" data-index="2" data-title="Gun Detection Model" data-desc="An object detection model trained with the YOLOv8 library to identify firearms in images and video, evaluated on precision, recall and mAP." data-stack="Python · YOLOv8 · Computer Vision" data-live="https://andrewmanteza.github.io/Capstone-Project-YOLO-V8/" data-github="https://github.com/AndrewManteza/Capstone-Project-YOLO-V8">
+        <li class="project-item" data-index="2" data-title="Gun Detection Model" data-desc="An object detection model fine-tuned with the YOLOv8 library to find firearms in images, evaluated on precision, recall and mAP. The model is exported to ONNX and runs entirely in the browser, so uploaded images never leave the user's device. Video detection is in progress." data-stack="Python · YOLOv8 · ONNX Runtime Web · Computer Vision" data-live="https://andrewmanteza.github.io/Capstone-Project-YOLO-V8/" data-github="https://github.com/AndrewManteza/Capstone-Project-YOLO-V8">
           <a href="#" class="project-link">
             <span class="project-number">03</span>
             <span class="project-title">Gun Detection Model</span>
@@ -76,10 +76,18 @@ https://templatemo.com/tm-616-split-index
             <span class="project-category">Machine Learning and Social Media Analytics</span>
           </a>
         </li>
+        <li class="project-item" data-index="4" data-title="Car Sale Turnaround-Time Predictor" data-desc="A full-stack app that estimates how many days a used vehicle will take to sell. A LassoCV model makes the prediction and a FastAPI backend serves it and stores it in PostgreSQL. Google Gemini explains each result in plain language using two backend tools, but never changes the number. Prompts are versioned and compared with a script, and GitHub Actions runs ruff and pytest on every pull request. The training target is synthetic, and the README says so." data-stack="Python · scikit-learn · FastAPI · PostgreSQL · React · Gemini function calling · MLflow · GitHub Actions" data-live="" data-github="https://github.com/AndrewManteza/carSalesTurnTime">
+          <a href="#" class="project-link">
+            <span class="project-number">05</span>
+            <span class="project-title">Car Sale Turnaround-Time Predictor</span>
+            <span class="project-arrow"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            <span class="project-category">Full-Stack Machine Learning and LLM Tool Calling</span>
+          </a>
+        </li>
 
       </ul>
       <div class="panel-footer">
-        <span>8 Projects</span>
+        <span>5 Projects</span>
         <span>Hover to Preview</span>
       </div>
     </div>
@@ -88,14 +96,18 @@ https://templatemo.com/tm-616-split-index
     <div class="panel" id="panel-about">
       <div class="about-content">
         <span class="about-label">About Me</span>
-        <h2 class="about-headline">Artificial Intelligence and<em>  Machine Learning Data Analytics</em> Development</h2>
+        <h2 class="about-headline">AI and <em>Software</em> Development</h2>
         <p class="about-body">
-          Computer Science graduate and current Data Analytics, Artificial Intelligence and Machine Learning post-graduate student with 3+ years of experience in customer-facing 
-          data and systems work. Led a full SAP Business One ERP implementation (production, finance, inventory), 
-          running stakeholder discovery sessions, translating business needs into technical configurations, and driving user adoption.
-          Builds LLM/RAG applications in Python, SQL, and Databricks, and uses AI-assisted development (Claude Code, Copilot) and 
-          develops Machine Learning models (Supervised and Unsupervised Learning) to accelerate data workflow design and solution delivery. Comfortable with ambiguity, 
-          strong at turning messy business problems into working, documented solutions.
+          Computer Science graduate and Artificial Intelligence &amp; Machine Learning post-graduate student at Lambton College, with 3+ years of
+          professional experience across software development, ERP implementation and data-heavy operations. Led a full SAP Business One
+          implementation (production, finance, inventory): ran stakeholder discovery sessions, turned business needs into system configuration
+          and drove user adoption.
+        </p>
+        <p class="about-body">
+          In my projects I build retrieval-augmented generation (RAG) and LLM applications with Python, LangChain/LangGraph and Databricks,
+          deploy them behind real front ends, and measure how well they retrieve. I also train supervised and unsupervised machine learning
+          models and build the APIs around them. I'm comfortable with ambiguity and good at turning messy business problems into working,
+          documented solutions.
         </p>
       
       </div>
@@ -109,10 +121,10 @@ https://templatemo.com/tm-616-split-index
        
         <div class="contact-details">
           <span>Direct</span>
-          <a href="mailto:hello@latitude.studio">manteza14@gmail.com</a>
+          <a href="mailto:manteza14@gmail.com">manteza14@gmail.com</a>
           <span>Social</span>
           <a href="https://www.linkedin.com/in/andrew-manteza-b004481b5/">LinkedIn</a>
-          <a href="https://github.com/AndrewManteza"> Github</a>
+          <a href="https://github.com/AndrewManteza">GitHub</a>
         </div>
       </div>
     </div>
@@ -136,79 +148,72 @@ https://templatemo.com/tm-616-split-index
       <span class="placeholder-text">Select a project</span>
     </div>
 
-    <!-- Work images -->
+    <!-- Work previews: one per project, matched by data-slide = project data-index -->
     <div class="canvas-image" data-slide="0">
-      <img src="images/templatemo-split-01.jpg" alt="Meridian" loading="lazy">
+      <img src="images/Beer.png" alt="Screenshot of the Beer Knowledge Chatbot" class="canvas-shot" loading="lazy">
       <div class="canvas-caption">
-        <div class="canvas-caption-title">Meridian</div>
-        <div class="canvas-caption-year">Architecture — 2026</div>
+        <div class="canvas-caption-title">Beer Knowledge Chatbot</div>
+        <div class="canvas-caption-year">Live on Vercel — 2026</div>
       </div>
     </div>
     <div class="canvas-image" data-slide="1">
-      <img src="images/templatemo-split-02.jpg" alt="Still Water" loading="lazy">
+      <img src="images/movie-rag.png" alt="Screenshot of the MovieRAG chat app" class="canvas-shot" loading="lazy">
       <div class="canvas-caption">
-        <div class="canvas-caption-title">Still Water</div>
-        <div class="canvas-caption-year">Editorial — 2025</div>
+        <div class="canvas-caption-title">MovieRAG</div>
+        <div class="canvas-caption-year">Capstone · Live on Vercel — 2026</div>
       </div>
     </div>
     <div class="canvas-image" data-slide="2">
-      <img src="images/templatemo-split-03.jpg" alt="Terrain" loading="lazy">
+      <img src="images/weapon-detection.png" alt="Screenshot of the in-browser weapon detection scanner" class="canvas-shot" loading="lazy">
       <div class="canvas-caption">
-        <div class="canvas-caption-title">Terrain</div>
-        <div class="canvas-caption-year">Landscape — 2025</div>
+        <div class="canvas-caption-title">Weapon Detection Scan</div>
+        <div class="canvas-caption-year">Runs in the browser — 2026</div>
       </div>
     </div>
     <div class="canvas-image" data-slide="3">
-      <img src="images/templatemo-split-04.jpg" alt="Mono" loading="lazy">
-      <div class="canvas-caption">
-        <div class="canvas-caption-title">Mono</div>
-        <div class="canvas-caption-year">Fashion — 2025</div>
+      <div class="canvas-card">
+        <span class="canvas-card-eyebrow">How it works</span>
+        <h3 class="canvas-card-title">Public Sentiment on AI in YouTube</h3>
+        <ol class="canvas-card-flow">
+          <li>Collect comments with the YouTube API</li>
+          <li>Clean text with NLTK and spaCy</li>
+          <li>Score sentiment and embed comments</li>
+          <li>Cluster into topics</li>
+          <li>Aggregate by time and creative field</li>
+        </ol>
+        <span class="canvas-card-stack">pandas · NLTK · spaCy · sentence-transformers · scikit-learn</span>
       </div>
     </div>
     <div class="canvas-image" data-slide="4">
-      <img src="images/templatemo-split-05.jpg" alt="Solstice" loading="lazy">
-      <div class="canvas-caption">
-        <div class="canvas-caption-title">Solstice</div>
-        <div class="canvas-caption-year">Fine Art — 2024</div>
-      </div>
-    </div>
-    <div class="canvas-image" data-slide="5">
-      <img src="images/templatemo-split-06.jpg" alt="Patina" loading="lazy">
-      <div class="canvas-caption">
-        <div class="canvas-caption-title">Patina</div>
-        <div class="canvas-caption-year">Product — 2024</div>
-      </div>
-    </div>
-    <div class="canvas-image" data-slide="6">
-      <img src="images/templatemo-split-07.jpg" alt="Nocturne" loading="lazy">
-      <div class="canvas-caption">
-        <div class="canvas-caption-title">Nocturne</div>
-        <div class="canvas-caption-year">Portrait — 2024</div>
-      </div>
-    </div>
-    <div class="canvas-image" data-slide="7">
-      <img src="images/templatemo-split-08.jpg" alt="Flux" loading="lazy">
-      <div class="canvas-caption">
-        <div class="canvas-caption-title">Flux</div>
-        <div class="canvas-caption-year">Motion — 2024</div>
+      <div class="canvas-card">
+        <span class="canvas-card-eyebrow">How it works</span>
+        <h3 class="canvas-card-title">Lasso predicts, the LLM explains</h3>
+        <ol class="canvas-card-flow">
+          <li>React form sends a vehicle to FastAPI</li>
+          <li>LassoCV pipeline predicts days to sell</li>
+          <li>Prediction is stored in PostgreSQL</li>
+          <li>Gemini explains it using two tools: similar vehicles and comparisons</li>
+          <li>CI runs ruff and pytest on every pull request</li>
+        </ol>
+        <span class="canvas-card-stack">FastAPI · PostgreSQL · scikit-learn · Gemini · React · GitHub Actions</span>
       </div>
     </div>
 
     <!-- About context image -->
     <div class="canvas-context" data-context="about">
-      <img src="images/templatemo-split-09.jpg" alt="Studio" loading="lazy">
+      <img src="images/templatemo-split-09.jpg" alt="" loading="lazy">
       <div class="canvas-context-overlay">
-        <p class="canvas-context-quote">"Photography is the story I fail to put into words."</p>
-        <span class="canvas-context-attr">— Destin Sparks</span>
+        <p class="canvas-context-quote">"Turning messy business problems into working, documented solutions."</p>
+        <span class="canvas-context-attr">— Ottawa, Ontario</span>
       </div>
     </div>
 
     <!-- Contact context image -->
     <div class="canvas-context" data-context="contact">
-      <img src="images/templatemo-split-10.jpg" alt="Contact" loading="lazy">
+      <img src="images/templatemo-split-10.jpg" alt="" loading="lazy">
       <div class="canvas-context-overlay">
-        <p class="canvas-context-quote">"We'd love to hear about your next project."</p>
-        <span class="canvas-context-attr">— Latitude Studio</span>
+        <p class="canvas-context-quote">"Open to AI, LLM and software developer roles in Canada."</p>
+        <span class="canvas-context-attr">— Andrew Manteza</span>
       </div>
     </div>
 
@@ -232,13 +237,13 @@ https://templatemo.com/tm-616-split-index
 
 <!-- Site Footer -->
 <footer class="site-footer">
-  <span>&copy; 2026 Latitude. All rights reserved.</span>
+  <span>&copy; 2026 Andrew Manteza</span>
   <div class="footer-links">
-    <a href="#">Privacy</a>
+    <a href="https://github.com/AndrewManteza" target="_blank" rel="noopener">GitHub</a>
     <span class="footer-dot">&middot;</span>
-    <a href="#">Terms</a>
+    <a href="https://www.linkedin.com/in/andrew-manteza-b004481b5/" target="_blank" rel="noopener">LinkedIn</a>
     <span class="footer-dot">&middot;</span>
-    <a href="https://templatemo.com" rel="nofollow" target="_blank">TemplateMo</a>
+    <a href="https://templatemo.com" rel="nofollow" target="_blank">Template by TemplateMo</a>
   </div>
 </footer>
 <script src="templatemo-split-index.js"></script>
