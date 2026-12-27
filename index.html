@@ -44,20 +44,20 @@ https://templatemo.com/tm-616-split-index
         <span>Selected Works — 2024 / 2026</span>
       </div>
       <ul class="project-list" id="projectList">
-        <li class="project-item" data-index="0" data-title="RAG Based Beer Knowledge Chatbot" data-desc="A retrieval-augmented chatbot that answers questions about beer styles, flavours and brewing, grounded in the Brewers Association style guidelines. The guidelines are embedded and indexed with Databricks Vector Search, conversation history is stored in a Delta table, and a custom comparison tool contrasts two styles side by side. A React front end and an Express proxy on Vercel keep the Databricks token off the client." data-stack="Python · LangChain · Databricks Vector Search · MLflow · React · Express · Vercel" data-live="https://ragbeerscouser.vercel.app/" data-github="https://github.com/AndrewManteza/ragbeerscouser">
+        <li class="project-item project-featured" data-index="1" data-title="RAG Based Movie Recommendation Chatbot" data-desc="My capstone, rebuilt to run anywhere: a conversational movie recommender over 26,000+ films. A LangGraph pipeline rewrites follow-up questions into standalone searches, retrieves with hybrid search in PostgreSQL (pgvector and full-text, merged with reciprocal rank fusion), answers with gpt-oss-120b on Groq using only the movies it retrieved, and falls back to web search when the catalog can't answer. Tuning raised retrieval hit rate@3 from 0.053 to 0.684. It runs as FastAPI in Docker on Render with Neon Postgres and a Next.js front end on Vercel, with free-question limits and CI in GitHub Actions. The first version ran on Databricks Vector Search and MLflow." data-stack="Python · LangGraph · FastAPI · PostgreSQL + pgvector · Groq · Docker · Next.js · GitHub Actions" data-live="https://capstonemovierecommendation.vercel.app" data-github="https://github.com/AndrewManteza/CAPSTONE_MOVIE_RECOMMENDATION">
           <a href="#" class="project-link">
             <span class="project-number">01</span>
+            <span class="project-title"><span class="project-badge">Featured · Live demo</span>RAG Based Movie Recommendation Chatbot</span>
+            <span class="project-arrow"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            <span class="project-category">Artificial Intelligence (LangGraph · RAG)</span>
+          </a>
+        </li>
+        <li class="project-item" data-index="0" data-title="RAG Based Beer Knowledge Chatbot" data-desc="A retrieval-augmented chatbot that answers questions about beer styles, flavours and brewing, grounded in the Brewers Association style guidelines. The guidelines are embedded and indexed with Databricks Vector Search, conversation history is stored in a Delta table, and a custom comparison tool contrasts two styles side by side. A React front end and an Express proxy on Vercel keep the Databricks token off the client." data-stack="Python · LangChain · Databricks Vector Search · MLflow · React · Express · Vercel" data-live="https://ragbeerscouser.vercel.app/" data-github="https://github.com/AndrewManteza/ragbeerscouser">
+          <a href="#" class="project-link">
+            <span class="project-number">02</span>
             <span class="project-title">RAG Based Beer Knowledge Chatbot</span>
             <span class="project-arrow"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
             <span class="project-category">Artificial Intelligence and Machine Learning (Databricks)</span>
-          </a>
-        </li>
-        <li class="project-item" data-index="1" data-title="RAG Based Movie Recommendation Chatbot" data-desc="My capstone, rebuilt to run anywhere: a conversational movie recommender over 26,000+ films. A LangGraph pipeline rewrites follow-up questions into standalone searches, retrieves with hybrid search in PostgreSQL (pgvector and full-text, merged with reciprocal rank fusion), answers with gpt-oss-120b on Groq using only the movies it retrieved, and falls back to web search when the catalog can't answer. Tuning raised retrieval hit rate@3 from 0.053 to 0.684. It runs as FastAPI in Docker on Render with Neon Postgres and a Next.js front end on Vercel, with free-question limits and CI in GitHub Actions. The first version ran on Databricks Vector Search and MLflow." data-stack="Python · LangGraph · FastAPI · PostgreSQL + pgvector · Groq · Docker · Next.js · GitHub Actions" data-live="https://capstonemovierecommendation.vercel.app" data-github="https://github.com/AndrewManteza/CAPSTONE_MOVIE_RECOMMENDATION">
-          <a href="#" class="project-link">
-            <span class="project-number">02</span>
-            <span class="project-title">RAG Based Movie Recommendation Chatbot</span>
-            <span class="project-arrow"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-            <span class="project-category">Artificial Intelligence (LangGraph · RAG)</span>
           </a>
         </li>
         <li class="project-item" data-index="2" data-title="Gun Detection Model" data-desc="An object detection model fine-tuned with the YOLOv8 library to find firearms in images, evaluated on precision, recall and mAP. The model is exported to ONNX and runs entirely in the browser, so uploaded images never leave the user's device. Video detection is in progress." data-stack="Python · YOLOv8 · ONNX Runtime Web · Computer Vision" data-live="https://andrewmanteza.github.io/Capstone-Project-YOLO-V8/" data-github="https://github.com/AndrewManteza/Capstone-Project-YOLO-V8">
