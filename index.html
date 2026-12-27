@@ -52,12 +52,12 @@ https://templatemo.com/tm-616-split-index
             <span class="project-category">Artificial Intelligence and Machine Learning (Databricks)</span>
           </a>
         </li>
-        <li class="project-item" data-index="1" data-title="RAG Based Movie Recommendation Chatbot" data-desc="My capstone: a conversational movie recommender built as a LangGraph pipeline that retrieves, generates, grades its own answer and falls back to a web search when the answer is weak. Movie data from Kaggle is chunked and indexed with Databricks Vector Search, the pipeline is served as an MLflow model on a Databricks endpoint, and retrieval quality is measured with hit rate and precision@k. A Next.js chat front end runs on Vercel." data-stack="Python · LangGraph · LangChain · Databricks Vector Search · MLflow · Next.js · Vercel" data-live="https://capstonemovierecommendation.vercel.app" data-github="https://github.com/AndrewManteza/CAPSTONE_MOVIE_RECOMMENDATION">
+        <li class="project-item" data-index="1" data-title="RAG Based Movie Recommendation Chatbot" data-desc="My capstone, rebuilt to run anywhere: a conversational movie recommender over 26,000+ films. A LangGraph pipeline rewrites follow-up questions into standalone searches, retrieves with hybrid search in PostgreSQL (pgvector and full-text, merged with reciprocal rank fusion), answers with gpt-oss-120b on Groq using only the movies it retrieved, and falls back to web search when the catalog can't answer. Tuning raised retrieval hit rate@3 from 0.053 to 0.684. It runs as FastAPI in Docker on Render with Neon Postgres and a Next.js front end on Vercel, with free-question limits and CI in GitHub Actions. The first version ran on Databricks Vector Search and MLflow." data-stack="Python · LangGraph · FastAPI · PostgreSQL + pgvector · Groq · Docker · Next.js · GitHub Actions" data-live="https://capstonemovierecommendation.vercel.app" data-github="https://github.com/AndrewManteza/CAPSTONE_MOVIE_RECOMMENDATION">
           <a href="#" class="project-link">
             <span class="project-number">02</span>
             <span class="project-title">RAG Based Movie Recommendation Chatbot</span>
             <span class="project-arrow"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-            <span class="project-category">Artificial Intelligence (LangGraph · Databricks)</span>
+            <span class="project-category">Artificial Intelligence (LangGraph · RAG)</span>
           </a>
         </li>
         <li class="project-item" data-index="2" data-title="Gun Detection Model" data-desc="An object detection model fine-tuned with the YOLOv8 library to find firearms in images, evaluated on precision, recall and mAP. The model is exported to ONNX and runs entirely in the browser, so uploaded images never leave the user's device. Video detection is in progress." data-stack="Python · YOLOv8 · ONNX Runtime Web · Computer Vision" data-live="https://andrewmanteza.github.io/Capstone-Project-YOLO-V8/" data-github="https://github.com/AndrewManteza/Capstone-Project-YOLO-V8">
@@ -104,8 +104,8 @@ https://templatemo.com/tm-616-split-index
           and drove user adoption.
         </p>
         <p class="about-body">
-          In my projects I build retrieval-augmented generation (RAG) and LLM applications with Python, LangChain/LangGraph and Databricks,
-          deploy them behind real front ends, and measure how well they retrieve. I also train supervised and unsupervised machine learning
+          In my projects I build retrieval-augmented generation (RAG) and LLM applications with Python, LangChain/LangGraph, FastAPI and
+          PostgreSQL with pgvector (and Databricks), deploy them behind real front ends, and measure how well they retrieve. I also train supervised and unsupervised machine learning
           models and build the APIs around them. I'm comfortable with ambiguity and good at turning messy business problems into working,
           documented solutions.
         </p>
@@ -160,7 +160,7 @@ https://templatemo.com/tm-616-split-index
       <img src="images/movie-rag.png" alt="Screenshot of the MovieRAG chat app" class="canvas-shot" loading="lazy">
       <div class="canvas-caption">
         <div class="canvas-caption-title">MovieRAG</div>
-        <div class="canvas-caption-year">Capstone · Live on Vercel — 2026</div>
+        <div class="canvas-caption-year">Capstone · Live on Vercel, Render and Neon — 2026</div>
       </div>
     </div>
     <div class="canvas-image" data-slide="2">
